@@ -1,0 +1,162 @@
+{
+  "_comment_ja": "【カスタマイズ用ファイル】キャラクターの名前・説明文・セリフ・画像パスを編集して保存するだけで、ビルドなしでゲームに反映されます。詳しい編集方法は README.md をご覧ください。",
+  "_comment_en": "Edit character names, descriptions, stats, quotes, and image paths below. Changes apply immediately without rebuilding TypeScript (see README.md).",
+  "characters": {
+    "classic": {
+      "nameJa": "蒼井 タクト",
+      "shortNameJa": "タクト",
+      "typeLabelJa": "コントロール型",
+      "cutInPhraseJa": "精密リリース！",
+      "traitTitleJa": "精密コントロール",
+      "traitDescJa": "振り子＆リリースゲージが緩やかで中央ゴールドを狙いやすく、投球ブレも最小限。安定感抜群の精密派！",
+      "ballLabelJa": "ギャラクシー（15ポンド）",
+      "accentHex": "#a78bfa",
+      "accentGlow": "rgba(167, 139, 250, 0.45)",
+      "fullbodyPath": "assets/sprites/bowlers/classic/fullbody.png",
+      "frontThrowPath": "assets/sprites/bowlers/classic/front_throw.png",
+      "expressionsPath": "assets/sprites/bowlers/classic/expressions_4x1.png",
+      "sprite": {
+        "idlePath": "assets/sprites/bowlers/classic/idle.png",
+        "throwSheetPath": "assets/sprites/bowlers/classic/throw_sheet_8x4.png"
+      },
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "curve": 3,
+        "control": 5
+      },
+      "quotes": {
+        "start": "「落ち着いた勝負をしよう。僕のコントロール、見せてあげるよ。」",
+        "playerStrike": "「なっ…そのコースを完璧に通すなんて！」",
+        "playerSpare": "「見事なスペアカバーだね。油断できないな。」",
+        "playerGutter": "「おっと、少し力みすぎたみたいだね。」",
+        "playerMiss": "「惜しい、ピンを外したね。次は冷静にいこう。」",
+        "cpuStrike": "「計算通り！完璧なポケットだ。」",
+        "cpuSpare": "「よし、狙い通りにしっかり拾えたよ。」",
+        "cpuGutter": "「しまった…リリースが少し早すぎたか！」",
+        "cpuMiss": "「うっ、ピンをかすめたか…惜しいミスだ。」",
+        "cpuLowFrame": "「うーん、レーンのオイル変化を読み違えたな…」",
+        "playerWin": "「完敗だよ。キミの安定感、本当に見事だった！」",
+        "cpuWin": "「僕の勝ちだね。いい勝負だった、また挑戦してくれよ。」",
+        "draw": "「同点とは…！お互いに一歩も譲らない名勝負だったね！」"
+      }
+    },
+    "crimson": {
+      "nameJa": "紅城 レイジ",
+      "shortNameJa": "レイジ",
+      "typeLabelJa": "スピード型",
+      "cutInPhraseJa": "剛速ストレート！",
+      "traitTitleJa": "最速ブレイク",
+      "traitDescJa": "全キャラ最速の剛速球と鋭いキレが武器。高速スイングを制してピンを一気に吹き飛ばす速攻ストライカー！",
+      "ballLabelJa": "サファイア（14.5ポンド）",
+      "accentHex": "#38bdf8",
+      "accentGlow": "rgba(56, 189, 248, 0.45)",
+      "fullbodyPath": "assets/sprites/bowlers/crimson/fullbody.png",
+      "frontThrowPath": "assets/sprites/bowlers/crimson/front_throw.png",
+      "expressionsPath": "assets/sprites/bowlers/crimson/expressions_4x1.png",
+      "sprite": {
+        "idlePath": "assets/sprites/bowlers/crimson/idle.png",
+        "throwSheetPath": "assets/sprites/bowlers/crimson/throw_sheet_8x4.png"
+      },
+      "stats": {
+        "power": 4,
+        "speed": 5,
+        "curve": 3,
+        "control": 3
+      },
+      "quotes": {
+        "start": "「ついてこられるか？俺の剛速球を見せてやる。」",
+        "playerStrike": "「ほう…やるじゃないか！面白くなってきたぜ！」",
+        "playerSpare": "「チッ、粘るな。悪くないカバーだ。」",
+        "playerGutter": "「甘いな。その程度じゃ俺には勝てないぜ。」",
+        "playerMiss": "「フッ、外したな。狙いが甘かったぜ。」",
+        "cpuStrike": "「フッ、スピードで粉砕だ！」",
+        "cpuSpare": "「この程度、造作もない。」",
+        "cpuGutter": "「クソッ…力みすぎたか！」",
+        "cpuMiss": "「チッ…抜けたか！」",
+        "cpuLowFrame": "「チッ、ピンが粘りやがったな…」",
+        "playerWin": "「…認めるよ、お前の勝ちだ。次はもっと速い球で決める。」",
+        "cpuWin": "「フッ、俺のスピードには追いつけなかったな。再戦はいつでも受けてやる。」",
+        "draw": "「引き分けか…面白い。決着は次のゲームでつけようぜ。」"
+      }
+    },
+    "rival": {
+      "nameJa": "豪腕 ケンジ",
+      "shortNameJa": "ケンジ",
+      "typeLabelJa": "パワー型",
+      "cutInPhraseJa": "豪腕ストライク！",
+      "traitTitleJa": "ヘビーピンキャリー",
+      "traitDescJa": "16ポンド級の重量ボールで強烈なピンアクション！多少のズレも圧倒的なパワーで弾き飛ばす豪腕派！",
+      "ballLabelJa": "エメラルド（16ポンド）",
+      "accentHex": "#2ec4b6",
+      "accentGlow": "rgba(46, 196, 182, 0.45)",
+      "fullbodyPath": "assets/sprites/bowlers/rival/fullbody.png",
+      "frontThrowPath": "assets/sprites/bowlers/rival/front_throw.png",
+      "expressionsPath": "assets/sprites/bowlers/rival/expressions_4x1.png",
+      "sprite": {
+        "idlePath": "assets/sprites/bowlers/rival/idle.png",
+        "throwSheetPath": "assets/sprites/bowlers/rival/throw_sheet_8x4.png"
+      },
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "curve": 2,
+        "control": 3
+      },
+      "quotes": {
+        "start": "「勝負だ！俺の豪腕ストライク、見せてやるぜ！」",
+        "playerStrike": "「うわっ、マジかよ！？完璧なポケットじゃないか！」",
+        "playerSpare": "「くっ、しぶといな！ちゃんと拾ってくるか！」",
+        "playerGutter": "「おっと、ガターか？緊張してるのかよ！」",
+        "playerMiss": "「おっと、ミスか！ピンを素通りしちまったな！」",
+        "cpuStrike": "「よっしゃあ！これが俺の実力だぜ！」",
+        "cpuSpare": "「ふぅ、きっちりカバーしたぜ！」",
+        "cpuGutter": "「なっ…！？手が滑っただけだぞ！」",
+        "cpuMiss": "「うわっ、ピンを外しちまった…！」",
+        "cpuLowFrame": "「ちくしょう…レーンのオイルが読めなかった！」",
+        "playerWin": "「くそっ、完全にやられたぜ…！次は絶対リベンジしてやるからな！」",
+        "cpuWin": "「ははっ！俺の勝ちだぜ！悔しかったらもう一戦どうだ？」",
+        "draw": "「マジかよ、同点！？最高に熱い勝負だったぜ！」"
+      }
+    },
+    "curve": {
+      "nameJa": "星野 ユナ",
+      "shortNameJa": "ユナ",
+      "typeLabelJa": "カーブ型",
+      "cutInPhraseJa": "魔球カーブ！",
+      "traitTitleJa": "高回転フック",
+      "traitDescJa": "強烈なスピンでレーン奥から大きく曲がり込む魔球カーブ！深いポケット角度でストライクを量産する技巧派！",
+      "ballLabelJa": "ルビー（14ポンド）",
+      "accentHex": "#ff4d6d",
+      "accentGlow": "rgba(255, 77, 109, 0.45)",
+      "fullbodyPath": "assets/sprites/bowlers/curve/fullbody.png",
+      "frontThrowPath": "assets/sprites/bowlers/curve/front_throw.png",
+      "expressionsPath": "assets/sprites/bowlers/curve/expressions_4x1.png",
+      "sprite": {
+        "idlePath": "assets/sprites/bowlers/curve/idle.png",
+        "throwSheetPath": "assets/sprites/bowlers/curve/throw_sheet_8x4.png"
+      },
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "curve": 5,
+        "control": 4
+      },
+      "quotes": {
+        "start": "「よろしくね！わたしの華麗なカーブ、見とれちゃダメだよ？」",
+        "playerStrike": "「えっ、すごーい！負けてられないね！」",
+        "playerSpare": "「おっ、ナイススペア！やるじゃん！」",
+        "playerGutter": "「あらら、ガター？リラックス、リラックス！」",
+        "playerMiss": "「あちゃー、惜しいミス！ピンを避けちゃったね！」",
+        "cpuStrike": "「やったぁ！完璧なフックでストライク！」",
+        "cpuSpare": "「ふふっ、バッチリ回収完了！」",
+        "cpuGutter": "「きゃっ！？曲がりすぎちゃったかも！」",
+        "cpuMiss": "「えーっ、ピンをすり抜けちゃったよ〜！」",
+        "cpuLowFrame": "「むぅ〜、あと一本だったのに悔しいなぁ！」",
+        "playerWin": "「負けちゃった〜！でもすっごく楽しかったよ、また勝負しよっ！」",
+        "cpuWin": "「やったぁ、わたしの勝ち！カーブのキレ、バッチリだったでしょ？」",
+        "draw": "「わぁ、ぴったり同点！すごい接戦だったね！」"
+      }
+    }
+  }
+}
